@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- raised MSRV to 1.95
+- updated dependencies, including cln-rpc and cln-plugin 0.8
+
 ## [0.3.1] - 2026-10-22
 
 ### Changed

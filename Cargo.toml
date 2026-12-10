@@ -2,7 +2,7 @@
 name = "vitality"
 version = "0.3.1"
 edition = "2024"
-rust-version = "1.85.0"
+rust-version = "1.95.0"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
@@ -23,7 +23,7 @@ cln-plugin = "0.8"
 jiff = "1"
 bitreq = { version = "0.4", features = ["async-https"] }
 
-parking_lot = "0.12"
+parking_lot = "0.13"
 
 log-panics = "2"
 
