@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## [0.3.2] - 2026-12-10
 
 ### Changed
-- raised MSRV to 1.95
-- updated dependencies, including cln-rpc and cln-plugin 0.8
+- Raise MSRV to 1.95.
+- Replace `chrono` with `jiff`.
+- Update dependencies, including `cln-rpc` 0.8 and `cln-plugin` 0.8.
 
 ## [0.3.1] - 2026-10-22
 
