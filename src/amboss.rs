@@ -1,9 +1,9 @@
 use std::time::Duration;
 
 use anyhow::{Error, anyhow};
-use chrono::Utc;
 use cln_plugin::Plugin;
 use cln_rpc::{ClnRpc, model::requests::SignmessageRequest};
+use jiff::Timestamp;
 use log::{info, warn};
 use serde_json::{Value, json};
 use tokio::time::{self, Instant};
@@ -21,7 +21,7 @@ async fn amboss_ping(plugin: Plugin<PluginState>) -> Result<(), Error> {
     let mut rpc = ClnRpc::new(&rpc_path).await?;
 
     let url = "https://api.amboss.space/graphql";
-    let timestamp = Utc::now().format("%Y-%m-%dT%H:%M:%S%z").to_string();
+    let timestamp = Timestamp::now().strftime("%Y-%m-%dT%H:%M:%S%z").to_string();
     info!("Timestamp: {timestamp}");
 
     let signature = rpc
